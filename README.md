@@ -10,6 +10,7 @@ Solved laboratory exercises for the **Napredno prospajanje u računalnim mrežam
 | [Practice2](Practice2/) | VLANs, access and trunk ports, and inter-VLAN routing (Router-on-a-Stick) | 3 `.pkt` files |
 | [Practice3](Practice3/) | RSTP, root bridge selection, redundant links, and network convergence | 1 `.pkt` file |
 | [Practice4](Practice4/) | EtherChannel, port-channel configuration, trunking, STP status, and link redundancy | 1 `.pkt` file |
+| [Practice5](Practice5/) | Layer 2 security, PortFast, native VLANs, port security with static, dynamic, and sticky MAC learning, aging, violation modes, and err-disabled recovery | 1 `.pkt` file |
 
 Task instructions in Croatian are available in [tasks on croatian.pdf](tasks%20on%20croatian.pdf). File numbers refer to the corresponding exercise and task.
 
